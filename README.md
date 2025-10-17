@@ -1,1 +1,2 @@
-# ma-premiere-quete
+# Ma première quête GitHub
+J'apprends à faire un commit !
